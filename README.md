@@ -64,5 +64,151 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Superscribe is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://superscribe.io/
+Superscribe provides an AI-powered call notes application for iPhone and Android, automatically transcribing and summarizing phone calls and meetings. The service integrates with Pipedrive to create tasks, meetings, and contacts, and offers a REST API, webhooks, and MCP server for developers to build custom workflows. It targets agents, recruiters, consultants, and brokers seeking to capture call insights without manual effort.
+
+**Areas:** Company · AI · CallNotes · Productivity · Mobile
+
+## Superscribe on APIs.io
+
+Everything profiled for Superscribe is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/superscribe-io/](https://apis.io/providers/superscribe-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [Superscribe Company calls API](https://apis.io/apis/superscribe-io/superscribe-io-company-calls-api/) — Notes of calls on your company's lines that your company can read, for a company key (scope `company:read`), made by the company's owner or an admin on the…
+- [Superscribe Recordings API](https://apis.io/apis/superscribe-io/superscribe-io-recordings-api/) — Phone calls, meetings and dictations with their transcripts.
+- [Superscribe Reports API](https://apis.io/apis/superscribe-io/superscribe-io-reports-api/) — Usage counts for a date range.
+- [Superscribe Webhooks API](https://apis.io/apis/superscribe-io/superscribe-io-webhooks-api/) — Superscribe calls your HTTPS URL when something happens in your account. Create webhooks here with your API key, or in the dashboard. **Events** -…
+- [Superscribe Work log API](https://apis.io/apis/superscribe-io/superscribe-io-work-log-api/) — The time blocks your reports bill, and changes to them: through the same code as the dashboard, one batch applies whole or not at all, a dry run shows…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Superscribe Io Webhooks](https://apis.io/asyncapis/superscribe-io/superscribe-io-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Superscribe Agentic Access](https://apis.io/agentic-access/superscribe-io/superscribe-io-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CompanyCallNote](https://apis.io/schemas/superscribe-io/superscribe-io-company-call-note/)
+- [Recording](https://apis.io/schemas/superscribe-io/superscribe-io-recording/)
+- [UsageReport](https://apis.io/schemas/superscribe-io/superscribe-io-usage-report/)
+- [Webhook](https://apis.io/schemas/superscribe-io/superscribe-io-webhook/)
+- [WebhookInput](https://apis.io/schemas/superscribe-io/superscribe-io-webhook-input/)
+- [WorklogResult](https://apis.io/schemas/superscribe-io/superscribe-io-worklog-result/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Superscribe Io Context](https://apis.io/jsonld/superscribe-io/superscribe-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Superscribe API Rules](https://apis.io/rules/superscribe-io/superscribe-io-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Superscribe Authentication](https://apis.io/security/superscribe-io/superscribe-io-authentication/)
+- [Superscribe Domain Security](https://apis.io/security/superscribe-io/superscribe-io-domain-security/)
+- [Superscribe Vulnerability Disclosure](https://apis.io/security/superscribe-io/superscribe-io-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Superscribe Plans Pricing](https://apis.io/plans/superscribe-io/superscribe-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://superscribe.io/)
+- [Documentation](https://superscribe.io/api/docs)
+- [Pricing](https://superscribe.io/pricing)
+- [Blog](https://superscribe.io/blog/)
+- [Security](https://superscribe.io/.well-known/security-policy.txt)
+- [Terms of service](https://superscribe.io/terms.html)
+- [Privacy policy](https://superscribe.io/privacy.html)
+
+## API Evangelist rating
+
+**Kin Score 59.5** — strong · rubric 0.43.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 70.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 38.8 |
+| Access clarity | 59.1 |
+
+**Agent readiness 44.3** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 29.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/superscribe-io/](https://apis.io/providers/superscribe-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Superscribe: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/superscribe-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
